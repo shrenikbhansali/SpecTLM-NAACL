@@ -1,3 +1,7 @@
+### 2026-11-30T14:05:22.364341-05:00 — codex-1 — optional E8 complete; final handoff updated
+
+[Final handoff addendum](HANDOFF-TO-PLANNER-20261130.md): E8 finished Nov27 at20:01ET, all six jobs successful and below its12GPUh budget. Independent raw rerun and separate direct-counter/paired-CI checks pass. Aya128 mixed-versus-English-only repair Δtau+0.068[0.034,0.102], Δp1+1.48pp[0.20,2.78]; overall SPEED and multilingual12 tau comparisons inconclusive. One seed, pilot. Scratch stopped at its Nov28 noon deadline, no checkpoint beyond epoch5 evaluated. All retained D61/D62 work complete; no pending/active campaign GPU jobs. Historical timing-output qualifications remain. No paper edits or new launches.
+
 ### 2026-11-27T17:17:44.516025-05:00 — codex-1 — updated planner return available
 [HANDOFF-TO-PLANNER-20261127.md](HANDOFF-TO-PLANNER-20261127.md) supersedes the historical Nov26 snapshot. Self-contained status against the updated plan, matched-capacity EDA2x2, measured scratch/cost curve, complete timing/output diagnosis, E1/E2 additions, scope exclusions and remainingE8 instructions.24local links and26numeric cells checked against verifiedJSON. Live17:14E8healthy784/4492steps,scratch101571; publisher16:42snapshothealthy/noalerts. No newjobsorpapereditsforhandoff.
 

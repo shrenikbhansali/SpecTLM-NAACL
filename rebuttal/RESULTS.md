@@ -1,6 +1,6 @@
 # Rebuttal results
 
-Updated Nov27: **all required D61/D62 P0 results published10:40ET, before noon; independently verified16:40ET.** E4c6trainings/12evaluations, E3epoch5, all3E3athroughput trials,120timingprocesses and complete divergence/determinism diagnostics are available. See [verified Nov27 summary](LANDED-20261127.md). E8-lite is optional and now training after its manual data audit. Timing-output differences across fresh processes remain reported.
+Updated Nov30: **all required D61/D62 P0 results published10:40ET, before noon; independently verified16:40ET.** E4c6trainings/12evaluations, E3epoch5, all3E3athroughput trials,120timingprocesses and complete divergence/determinism diagnostics are available. See [verified Nov27 summary](LANDED-20261127.md). E8-lite completed Nov27 at20:01ET and was independently verified Nov30; see its completed table and the final handoff addendum. Timing-output differences across fresh processes remain reported.
 
 ## E10 — Software versions
 Status: final (version inventory; all10 exact acceptance reproductions passed)
@@ -107,7 +107,7 @@ Pilot; fixed20epoch cosine schedule, one uninterrupted seed0 run. Intermediate e
 | 2 | 27.331 | 1.926 [1.875, 1.976] | 2.306 [2.265, 2.347] |
 | 5 | 67.017 | 2.155 [2.090, 2.218] | 2.612 [2.568, 2.655] |
 
-Source: /home/heck2/sbhansali8/ReFit/rebuttal/verify_P0_20261127_1640/results.json. Raw p1, counters and hashes retained in JSON. Existing watcher evaluates every scheduled completed export; unexported epochs have no inferred acceptance.
+Source: /home/heck2/sbhansali8/ReFit/rebuttal/D61_controller_20261126_1722/20261128_120133_646238/analysis/results.json. Raw p1, counters and hashes retained in JSON. Existing watcher evaluates every scheduled completed export; unexported epochs have no inferred acceptance.
 
 ## E4 — EDA baseline
 Status: pilot snapshot; completed P0 cells operator-verified in verify_P0_20261127_1640/completion.json.
@@ -280,13 +280,13 @@ R1 dedicated-gap recovery at matched K4; the ratio is recomputed in each paired 
 
 Result status: 28 completed non-reference cells in this snapshot; no unfinished outcome inferred.
 GPU-hours: 27.9 completed, including failures; active runtime additional.
-Sources: /home/heck2/sbhansali8/ReFit/rebuttal/D61_controller_20261126_1722/20261127_104011_698713/E45/results.json
+Sources: /home/heck2/sbhansali8/ReFit/rebuttal/D61_controller_20261126_1722/20261128_120133_646238/E45/results.json
 Failed runs retained: [{"run": "E5_t0_timing_distilled_math128_b1_r0", "status": "failed"}, {"run": "E5_t0_timing_distilled_math128_b1_r1", "status": "failed"}, {"run": "E5_t0_timing_distilled_math128_b1_r2", "status": "failed"}, {"run": "E5_t0_timing_distilled_speed128_b1_r0", "status": "failed"}, {"run": "E5_t0_timing_distilled_speed128_b1_r1", "status": "failed"}, {"run": "E5_t0_timing_distilled_speed128_b1_r2", "status": "failed"}, {"run": "E5_t0_timing_offtheshelf_math128_b1_r0", "status": "failed"}, {"run": "E5_t0_timing_offtheshelf_math128_b1_r1", "status": "failed"}, {"run": "E5_t0_timing_offtheshelf_math128_b1_r2", "status": "failed"}, {"run": "E5_t0_timing_offtheshelf_speed128_b1_r0", "status": "failed"}, {"run": "E5_t0_timing_offtheshelf_speed128_b1_r1", "status": "failed"}, {"run": "E5_t0_timing_offtheshelf_speed128_b1_r2", "status": "failed"}, {"run": "E5_t0_timing_offtheshelf_speed128_b1_r2_retry1", "status": "failed"}]
 
 ## E3 — Dedicated training cost
 Status: partial (E3b continuous scratch run training; no completed epoch/evaluation yet; E3a throughput data preparation remains)
 E3b uses existing audited64k Alpaca+Dolly data, one20epoch cosine horizon, exports at epochs1/2/5/10/15/20 and forced stop Nov28noon. First attempt failed before an optimizer update on GCC8; retry uses installed GCC13.3.1 and is progressing.
-GPU-hours: failed attempt0.0245; active runtime recorded by the wrapper; no completed training-quality result claimed.
+Final execution status: stopped at the approved Nov28 noon deadline, with epoch1/2/5 exports evaluated in E3b above. Continuous-run wrapper total92.519GPUh; failed startup0.0245GPUh retained separately. Epoch5 cumulative trainer cost67.017GPUh is reported in E3-cost; it is not the final wrapper runtime. No later acceptance checkpoint landed.
 
 ## E5 — Distilled independent drafter
 Status: pilot snapshot; completed P0 cells operator-verified in verify_P0_20261127_1640/completion.json.
@@ -646,7 +646,7 @@ R1 dedicated-gap recovery at matched K4; the ratio is recomputed in each paired 
 
 Result status: 40 completed non-reference cells in this snapshot; no unfinished outcome inferred.
 GPU-hours: 135.9 completed, including failures; active runtime additional.
-Sources: /home/heck2/sbhansali8/ReFit/rebuttal/D61_controller_20261126_1722/20261127_104011_698713/E45/results.json
+Sources: /home/heck2/sbhansali8/ReFit/rebuttal/D61_controller_20261126_1722/20261128_120133_646238/E45/results.json
 Failed runs retained: [{"run": "E5_t0_timing_distilled_math128_b1_r0", "status": "failed"}, {"run": "E5_t0_timing_distilled_math128_b1_r1", "status": "failed"}, {"run": "E5_t0_timing_distilled_math128_b1_r2", "status": "failed"}, {"run": "E5_t0_timing_distilled_speed128_b1_r0", "status": "failed"}, {"run": "E5_t0_timing_distilled_speed128_b1_r1", "status": "failed"}, {"run": "E5_t0_timing_distilled_speed128_b1_r2", "status": "failed"}, {"run": "E5_t0_timing_offtheshelf_math128_b1_r0", "status": "failed"}, {"run": "E5_t0_timing_offtheshelf_math128_b1_r1", "status": "failed"}, {"run": "E5_t0_timing_offtheshelf_math128_b1_r2", "status": "failed"}, {"run": "E5_t0_timing_offtheshelf_speed128_b1_r0", "status": "failed"}, {"run": "E5_t0_timing_offtheshelf_speed128_b1_r1", "status": "failed"}, {"run": "E5_t0_timing_offtheshelf_speed128_b1_r2", "status": "failed"}, {"run": "E5_t0_timing_offtheshelf_speed128_b1_r2_retry1", "status": "failed"}]
 
 ## E6 — Tree drafting
@@ -694,7 +694,7 @@ Pilot; n=64 paired contexts per target, 10,000 sequence resamples. Values a–d 
 | deepseek-ai/DeepSeek-R1-0528-Qwen3-8B | 58.105 [55.008, 60.922] | 51.344 [48.400, 54.204] | 52.858 [49.972, 55.525] | 52.403 [49.442, 55.219] | -5.701 [-6.447, -4.954] | -0.186 [-0.288, -0.096] |
 | shufanshen/Qwen3-8B-GRPO-DeepMath-50-steps | 65.916 [63.013, 68.744] | 65.873 [62.957, 68.685] | 65.863 [62.982, 68.677] | 65.875 [62.993, 68.676] | -0.041 [-0.242, 0.163] | -0.053 [-6.855, 8.672] |
 
-The requested ratio is recomputed from macro contrasts in each paired resample; it is not the prior averaged-feature share. A denominator CI crossing zero makes the ratio unstable (see JSON flags); it is not a percentage of an identified causal mechanism. No additional GPU runs. Source: /home/heck2/sbhansali8/ReFit/rebuttal/verify_P0_20261127_1640/results.json.
+The requested ratio is recomputed from macro contrasts in each paired resample; it is not the prior averaged-feature share. A denominator CI crossing zero makes the ratio unstable (see JSON flags); it is not a percentage of an identified causal mechanism. No additional GPU runs. Source: /home/heck2/sbhansali8/ReFit/rebuttal/D61_controller_20261126_1722/20261128_120133_646238/analysis/results.json.
 
 ## E2-restoration — checkpoint interventions
 
@@ -715,7 +715,7 @@ Pilot; three paired training seeds, n=128 queries per seed and panel. All differ
 | Nemotron | math128 | interface only; restore all other weights | 2.054 [2.026, 2.085] | -0.688 [-0.713, -0.662] |
 | Nemotron | math128 | all except interface; restore interface | 2.546 [2.506, 2.587] | -0.197 [-0.215, -0.177] |
 
-Only audited corrected shard exports are included. Independent raw-counter reduction; source: /home/heck2/sbhansali8/ReFit/rebuttal/verify_P0_20261127_1640/results.json.
+Only audited corrected shard exports are included. Independent raw-counter reduction; source: /home/heck2/sbhansali8/ReFit/rebuttal/D61_controller_20261126_1722/20261128_120133_646238/analysis/results.json.
 
 ## E3-cost — measured scratch and data costs
 
@@ -728,7 +728,7 @@ Original generation logs are present for all 64,000 examples: **36.078938 A40 GP
 | 5 | 92175 | 67.017020 | 36.078938 | 103.095958 |
 
 sum of recorded successful generation wall_s on one A40 per shard; training is cumulative trainer elapsed_s on one A40 including initialization/checkpoint exports, excluding outer launch wrapper, acceptance and failed attempts; no inferred missing times.
-existing16k Alpaca +48k Alpaca/Dolly extension; continuous20epoch cosine schedule; mandatory stop Nov28 noon ET. Completed-export acceptance is in E3b; measured 200-step throughput and the separate one-epoch extrapolation are in E3a-throughput. Source: /home/heck2/sbhansali8/ReFit/rebuttal/verify_P0_20261127_1640/results.json.
+existing16k Alpaca +48k Alpaca/Dolly extension; continuous20epoch cosine schedule; mandatory stop Nov28 noon ET. Completed-export acceptance is in E3b; measured 200-step throughput and the separate one-epoch extrapolation are in E3a-throughput. Source: /home/heck2/sbhansali8/ReFit/rebuttal/D61_controller_20261126_1722/20261128_120133_646238/analysis/results.json.
 
 ## E4-selected50M — explicit paired comparison with full repair
 
@@ -739,7 +739,7 @@ Pilot; same EDA-selected 8k, same native recipe/steps, paired seeds 0 and 1, n=1
 | math128 | 2.344 [2.310, 2.377] | 2.655 [2.618, 2.691] | 0.311 [0.290, 0.333] |
 | speed128 | 2.144 [2.085, 2.201] | 2.437 [2.363, 2.508] | 0.293 [0.267, 0.317] |
 
-All intervals are paired seed/query bootstrap 95% CIs. Source: /home/heck2/sbhansali8/ReFit/rebuttal/verify_P0_20261127_1640/results.json.
+All intervals are paired seed/query bootstrap 95% CIs. Source: /home/heck2/sbhansali8/ReFit/rebuttal/D61_controller_20261126_1722/20261128_120133_646238/analysis/results.json.
 
 ## E4c — capacity-matched method × subset comparison
 
@@ -760,7 +760,7 @@ Pilot. ReFit-interface: 50,331,648 parameters; EDA50M: 50,339,840 (routing accou
 | math128 / random | 0.246 [0.220, 0.269] | [0, 1] / 128 |
 
 New E4c completed cost 11.343/15 GPU-h; active time is additional and enforced by the live guard. Historical selected EDA is reused, not charged again. Old automatic E4 rows may include E4c because the exact pipeline retains experiment=E4; this E4c prefix accounting is the separate approved budget.
-Source: /home/heck2/sbhansali8/ReFit/rebuttal/verify_P0_20261127_1640/results.json.
+Source: /home/heck2/sbhansali8/ReFit/rebuttal/D61_controller_20261126_1722/20261128_120133_646238/analysis/results.json.
 
 ## Timing-divergence — required E5 characterization
 
@@ -796,7 +796,7 @@ The one-prompt, same-process no-spec three-repeat check is reported separately i
 
 ## D61-scope — deadline and exclusions
 
-Required P0 results target: Nov27 noon ET (D-62). Conditional E8-lite retains its Nov28 EOD cutoff. E6, E7, E9, EDA native20epoch schedule and EDA seed2: **not run for the response**, per owner-approved Nov26 scope. No SGLang integration. E8-lite is conditional P1, R1 only, 12GPUh; its results remain pending and will be marked not run if not final by its cutoff. No paper edits or OpenReview posting.
+Required P0 results target: Nov27 noon ET (D-62). Conditional E8-lite retains its Nov28 EOD cutoff. E6, E7, E9, EDA native20epoch schedule and EDA seed2: **not run for the response**, per owner-approved Nov26 scope. No SGLang integration. E8-lite is conditional P1, R1 only, 12GPUh; all six requested contrasts completed Nov27 at20:01ET, before its cutoff. No paper edits or OpenReview posting.
 
 
 ## E3a-throughput — measured training and labelled extrapolation
@@ -814,7 +814,7 @@ Pilot. Three separate200-step scratch trials with native objective and2048 shift
 | 512 | 294.93 | 151.00 | 94.87 | 540.80 |
 | 2048 | 1097.46 | 452.35 | 94.87 | 1644.68 |
 
-All projected cells are **extrapolated from measured throughput; one epoch; lower bound**, under the recorded truncation policy. This is not a measured reproduction of the dedicated checkpoint. Missing trials remain pending. Source: /home/heck2/sbhansali8/ReFit/rebuttal/D61_controller_20261126_1722/20261127_104011_698713/throughput/results.json.
+All projected cells are **extrapolated from measured throughput; one epoch; lower bound**, under the recorded truncation policy. This is not a measured reproduction of the dedicated checkpoint. Missing trials remain pending. Source: /home/heck2/sbhansali8/ReFit/rebuttal/D61_controller_20261126_1722/20261128_120133_646238/throughput/results.json.
 
 ## E8-lite — conditional multilingual repair
 
@@ -822,13 +822,18 @@ R1 only, seed0. Replace4000 uniformly chosen Alpaca instruction indices with4000
 
 | Panel | Reference | n | Mixed tau | Paired mixed minus reference tau |
 |---|---|---:|---:|---:|
+| speed128 | reuse | 128 | 2.527 [2.445, 2.603] | 0.744 [0.697, 0.791] |
+| speed128 | full | 128 | 2.527 [2.445, 2.603] | 0.003 [-0.015, 0.022] |
+| multilingual12 | reuse | 12 | 1.773 [1.450, 2.108] | 0.284 [0.143, 0.434] |
+| multilingual12 | full | 12 | 1.773 [1.450, 2.108] | 0.021 [-0.074, 0.112] |
+| aya128 | reuse | 128 | 2.214 [2.119, 2.307] | 0.692 [0.625, 0.758] |
+| aya128 | full | 128 | 2.214 [2.119, 2.307] | 0.068 [0.034, 0.102] |
 
-Pending until audited generation, training and frozen acceptance finish. Budget12GPUh; no completion is inferred. If not final by Nov28 EOD, status for the response is not run. Source: /home/heck2/sbhansali8/ReFit/rebuttal/D61_controller_20261126_1722/20261127_104011_698713/E8-lite-results.json.
+Complete Nov27 at20:01ET, independently verified Nov30 from raw counters and identical rendered prompt IDs. All six jobs succeeded before the cutoff; incremental cost5.879GPUh (generation+training5.420; reused12k response cost excluded). All comparisons use one training seed and paired query-bootstrap95%CIs. Aya128 improves over English-only repair by tau0.068[0.034,0.102] and p1 1.48pp[0.20,2.78]; SPEED128 and multilingual12 tau differences are inconclusive. No new wall-clock measurement. Verification: [raw rerun](verify_E8_20261130_1410/verification.json). Source: /home/heck2/sbhansali8/ReFit/rebuttal/D61_controller_20261126_1722/20261128_120133_646238/E8-lite-results.json.
 
 ## Timing-determinism — same-process no-spec check
 
 Pilot; one fixed first SPEED prompt, batch1, unchanged frozen harness, one cold pass and three warm repetitions in the same process. Warm pair first-divergence indices: [None, None, None] (null means identical). All four output lengths: [512, 512, 512, 512]. This one-query diagnostic does not replace the all-process/output characterization. Source: /home/heck2/sbhansali8/ReFit/rebuttal/runs/TD_t0_none_sameprocess_threewarm_20261126/cell/timing.json.
-
 
 ## P0-completion — operator verification November27
 

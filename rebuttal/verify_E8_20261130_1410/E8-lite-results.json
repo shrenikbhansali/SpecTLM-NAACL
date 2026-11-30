@@ -1,0 +1,275 @@
+{
+  "status": "pilot",
+  "results": [
+    {
+      "panel": "speed128",
+      "reference": "reuse",
+      "reference_source": "/home/heck2/sbhansali8/ReFit/rebuttal/runs/BASELINE_t0_reuse_speed128_s0_exactfamily/cell",
+      "candidate_source": "/home/heck2/sbhansali8/ReFit/rebuttal/runs/E8lite_t0_mixed_speed128_s0/cell",
+      "raw_sha256": [
+        "4963378422f4ff7ec681a31498442af9e734c810127aa3f1a0ee175201644a22",
+        "8636d589a575795620a0a3c0b744cce848d1751f3ab89911811129ccd7d00681"
+      ],
+      "n": 128,
+      "seeds": [
+        0
+      ],
+      "excluded_zero_step": 0,
+      "reference_tau": 1.7831209514976243,
+      "reference_tau_ci95": [
+        1.7370937043267332,
+        1.8282527241742974
+      ],
+      "candidate_tau": 2.5273972945202097,
+      "candidate_tau_ci95": [
+        2.4454341338277406,
+        2.603297164281326
+      ],
+      "delta_tau": 0.7442763430225863,
+      "delta_tau_ci95": [
+        0.6973781472539712,
+        0.7905992103007439
+      ],
+      "reference_p1": 0.43403080861734084,
+      "reference_p1_ci95": [
+        0.4144660219254634,
+        0.4520562346716605
+      ],
+      "candidate_p1": 0.6473499598937961,
+      "candidate_p1_ci95": [
+        0.6199099242148407,
+        0.6715230534445387
+      ],
+      "delta_p1": 0.2133191512764552,
+      "delta_p1_ci95": [
+        0.2001075273110319,
+        0.2267669848140384
+      ]
+    },
+    {
+      "panel": "speed128",
+      "reference": "full",
+      "reference_source": "/home/heck2/sbhansali8/ReFit/rebuttal/runs/BASELINE_t0_full_speed128_s0_cachefix1/cell",
+      "candidate_source": "/home/heck2/sbhansali8/ReFit/rebuttal/runs/E8lite_t0_mixed_speed128_s0/cell",
+      "raw_sha256": [
+        "e153b4e2b3567418bee4bfc190af0130bde073f90fa897cfe9786a8bfe22a896",
+        "8636d589a575795620a0a3c0b744cce848d1751f3ab89911811129ccd7d00681"
+      ],
+      "n": 128,
+      "seeds": [
+        0
+      ],
+      "excluded_zero_step": 0,
+      "reference_tau": 2.523922512880032,
+      "reference_tau_ci95": [
+        2.4408842078717474,
+        2.6024128769433292
+      ],
+      "candidate_tau": 2.5273972945202097,
+      "candidate_tau_ci95": [
+        2.4454341338277406,
+        2.603297164281326
+      ],
+      "delta_tau": 0.0034747816401781654,
+      "delta_tau_ci95": [
+        -0.014908080125396052,
+        0.022138077843981144
+      ],
+      "reference_p1": 0.6447554543543207,
+      "reference_p1_ci95": [
+        0.6166912810554008,
+        0.6698777555403288
+      ],
+      "candidate_p1": 0.6473499598937961,
+      "candidate_p1_ci95": [
+        0.6199099242148407,
+        0.6715230534445387
+      ],
+      "delta_p1": 0.002594505539475861,
+      "delta_p1_ci95": [
+        -0.002450384739073336,
+        0.007819280939323119
+      ]
+    },
+    {
+      "panel": "multilingual12",
+      "reference": "reuse",
+      "reference_source": "/home/heck2/sbhansali8/ReFit/rebuttal/runs/BASELINE_t0_reuse_speed128_s0_exactfamily/cell",
+      "candidate_source": "/home/heck2/sbhansali8/ReFit/rebuttal/runs/E8lite_t0_mixed_speed128_s0/cell",
+      "raw_sha256": [
+        "4963378422f4ff7ec681a31498442af9e734c810127aa3f1a0ee175201644a22",
+        "8636d589a575795620a0a3c0b744cce848d1751f3ab89911811129ccd7d00681"
+      ],
+      "n": 12,
+      "seeds": [
+        0
+      ],
+      "excluded_zero_step": 0,
+      "reference_tau": 1.4892934085552565,
+      "reference_tau_ci95": [
+        1.2728386746630822,
+        1.7271040870159042
+      ],
+      "candidate_tau": 1.7730098949025728,
+      "candidate_tau_ci95": [
+        1.4496508425037604,
+        2.1081900625085255
+      ],
+      "delta_tau": 0.28371648634731633,
+      "delta_tau_ci95": [
+        0.143250983040082,
+        0.43448850129568234
+      ],
+      "reference_p1": 0.2567561325630499,
+      "reference_p1_ci95": [
+        0.15230625088566854,
+        0.3696788629571539
+      ],
+      "candidate_p1": 0.344725096769069,
+      "candidate_p1_ci95": [
+        0.21216613670962603,
+        0.480392359394625
+      ],
+      "delta_p1": 0.08796896420601912,
+      "delta_p1_ci95": [
+        0.04433728366287324,
+        0.13421207311227093
+      ]
+    },
+    {
+      "panel": "multilingual12",
+      "reference": "full",
+      "reference_source": "/home/heck2/sbhansali8/ReFit/rebuttal/runs/BASELINE_t0_full_speed128_s0_cachefix1/cell",
+      "candidate_source": "/home/heck2/sbhansali8/ReFit/rebuttal/runs/E8lite_t0_mixed_speed128_s0/cell",
+      "raw_sha256": [
+        "e153b4e2b3567418bee4bfc190af0130bde073f90fa897cfe9786a8bfe22a896",
+        "8636d589a575795620a0a3c0b744cce848d1751f3ab89911811129ccd7d00681"
+      ],
+      "n": 12,
+      "seeds": [
+        0
+      ],
+      "excluded_zero_step": 0,
+      "reference_tau": 1.752255517529149,
+      "reference_tau_ci95": [
+        1.400658766110312,
+        2.1360972686530535
+      ],
+      "candidate_tau": 1.7730098949025728,
+      "candidate_tau_ci95": [
+        1.4496508425037604,
+        2.1081900625085255
+      ],
+      "delta_tau": 0.02075437737342393,
+      "delta_tau_ci95": [
+        -0.07387835483724997,
+        0.11150038133842859
+      ],
+      "reference_p1": 0.3257350983966771,
+      "reference_p1_ci95": [
+        0.1894003540429529,
+        0.4699243764869266
+      ],
+      "candidate_p1": 0.344725096769069,
+      "candidate_p1_ci95": [
+        0.21216613670962603,
+        0.480392359394625
+      ],
+      "delta_p1": 0.018989998372391927,
+      "delta_p1_ci95": [
+        -0.0035259354444138295,
+        0.044014819322467494
+      ]
+    },
+    {
+      "panel": "aya128",
+      "reference": "reuse",
+      "reference_source": "/home/heck2/sbhansali8/ReFit/rebuttal/runs/E8lite_t0_reuse_aya128_s0/cell",
+      "candidate_source": "/home/heck2/sbhansali8/ReFit/rebuttal/runs/E8lite_t0_mixed_aya128_s0/cell",
+      "raw_sha256": [
+        "db869154e26c727ed3ace63ce94d8f131d4710780ae53b3fcb401bf5348133ec",
+        "1c14c12f95c30d929f7a65f207e845d0200ff7329a0b16b46568ed63ba318ff6"
+      ],
+      "n": 128,
+      "seeds": [
+        0
+      ],
+      "excluded_zero_step": 0,
+      "reference_tau": 1.5216375153355948,
+      "reference_tau_ci95": [
+        1.4838609074803017,
+        1.5593882901960974
+      ],
+      "candidate_tau": 2.214097323715148,
+      "candidate_tau_ci95": [
+        2.119487414059269,
+        2.3065517637615125
+      ],
+      "delta_tau": 0.6924598083795541,
+      "delta_tau_ci95": [
+        0.6250966010964661,
+        0.7579539970338937
+      ],
+      "reference_p1": 0.32866345136683417,
+      "reference_p1_ci95": [
+        0.30824073123840745,
+        0.3487720576992044
+      ],
+      "candidate_p1": 0.5251711807571775,
+      "candidate_p1_ci95": [
+        0.4885717935246607,
+        0.5612754685281763
+      ],
+      "delta_p1": 0.19650772939034347,
+      "delta_p1_ci95": [
+        0.17400318059246245,
+        0.21840173250012093
+      ]
+    },
+    {
+      "panel": "aya128",
+      "reference": "full",
+      "reference_source": "/home/heck2/sbhansali8/ReFit/rebuttal/runs/E8lite_t0_full_aya128_s0/cell",
+      "candidate_source": "/home/heck2/sbhansali8/ReFit/rebuttal/runs/E8lite_t0_mixed_aya128_s0/cell",
+      "raw_sha256": [
+        "ce4c523913bf4aaf4442d92dc83586c6efb9490b64ba00f7136131b0621b617b",
+        "1c14c12f95c30d929f7a65f207e845d0200ff7329a0b16b46568ed63ba318ff6"
+      ],
+      "n": 128,
+      "seeds": [
+        0
+      ],
+      "excluded_zero_step": 0,
+      "reference_tau": 2.146309968018835,
+      "reference_tau_ci95": [
+        2.0559639563386805,
+        2.2342114221549894
+      ],
+      "candidate_tau": 2.214097323715148,
+      "candidate_tau_ci95": [
+        2.119487414059269,
+        2.3065517637615125
+      ],
+      "delta_tau": 0.06778735569631425,
+      "delta_tau_ci95": [
+        0.03404486379918071,
+        0.10161582226724308
+      ],
+      "reference_p1": 0.5103405518543868,
+      "reference_p1_ci95": [
+        0.47435572017108146,
+        0.5448517583591658
+      ],
+      "candidate_p1": 0.5251711807571775,
+      "candidate_p1_ci95": [
+        0.4885717935246607,
+        0.5612754685281763
+      ],
+      "delta_p1": 0.014830628902790598,
+      "delta_p1_ci95": [
+        0.0020367769048234355,
+        0.027783848648161365
+      ]
+    }
+  ]
+}

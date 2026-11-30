@@ -197,7 +197,7 @@ def e8_report(stage):
        'R1 only, seed0. Replace4000 uniformly chosen Alpaca instruction indices with4000 Aya instructions, retaining12000 original responses. Six language labels match the12 SPEED multilingual queries: Arabic, English (including translation requests), French, Spanish, Thai, Vietnamese. Counts and fixed held-out128 allocation are in E8_lite_inputs_20261126/manifest.json. All new training/evaluation queries deduplicated against existing evaluation and full English-only training data; disjoint Aya panel. No language chosen from evaluation outcomes.',
        '','| Panel | Reference | n | Mixed tau | Paired mixed minus reference tau |','|---|---|---:|---:|---:|']
     for r in results:lines.append(f"| {r['panel']} | {r['reference']} | {r['n']} | {fmt(r['candidate_tau'],r['candidate_tau_ci95'])} | {fmt(r['delta_tau'],r['delta_tau_ci95'])} |")
-    lines+=['','Pending until audited generation, training and frozen acceptance finish. Budget12GPUh; no completion is inferred. If not final by Nov28 EOD, status for the response is not run. Source: '+str(stage/'E8-lite-results.json')+'.']
+    lines+=['','Only completed frozen acceptance contrasts are shown. Budget12GPUh; completion requires audited generation, training and all requested panels before the Nov28 EOD cutoff. Source: '+str(stage/'E8-lite-results.json')+'.']
     return '\n'.join(lines)
 
 

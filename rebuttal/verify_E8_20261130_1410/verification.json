@@ -1,0 +1,102 @@
+{
+  "verified_at_et": "2026-11-30T14:04:04.102989-05:00",
+  "status": "pass",
+  "automatic_snapshot": "/home/heck2/sbhansali8/ReFit/rebuttal/D61_controller_20261126_1722/20261128_120133_646238/E8-lite-results.json",
+  "exact_raw_rerun_match": true,
+  "checks": [
+    {
+      "panel": "speed128",
+      "reference": "reuse",
+      "n": 128,
+      "raw_counters_and_paired_ci": "PASS",
+      "identical_rendered_ids": true
+    },
+    {
+      "panel": "speed128",
+      "reference": "full",
+      "n": 128,
+      "raw_counters_and_paired_ci": "PASS",
+      "identical_rendered_ids": true
+    },
+    {
+      "panel": "multilingual12",
+      "reference": "reuse",
+      "n": 12,
+      "raw_counters_and_paired_ci": "PASS",
+      "identical_rendered_ids": true
+    },
+    {
+      "panel": "multilingual12",
+      "reference": "full",
+      "n": 12,
+      "raw_counters_and_paired_ci": "PASS",
+      "identical_rendered_ids": true
+    },
+    {
+      "panel": "aya128",
+      "reference": "reuse",
+      "n": 128,
+      "raw_counters_and_paired_ci": "PASS",
+      "identical_rendered_ids": true
+    },
+    {
+      "panel": "aya128",
+      "reference": "full",
+      "n": 128,
+      "raw_counters_and_paired_ci": "PASS",
+      "identical_rendered_ids": true
+    }
+  ],
+  "jobs": [
+    {
+      "name": "E8lite_t0_aya4000_generation_s0",
+      "gpu_h": 2.1910699389283157,
+      "finished_et": "2026-11-26T23:26:45.114914-05:00",
+      "metrics_sha256": "f1c7cacd665481cf2e50139feaec61206e2269e420b5118270a983f3d0adb026"
+    },
+    {
+      "name": "E8lite_t0_full_aya128_s0",
+      "gpu_h": 0.10562138618248153,
+      "finished_et": "2026-11-26T21:55:28.483336-05:00",
+      "metrics_sha256": "fdd2f7d18fe0c9f8ff6ae4396b67b002a4f2db7e9281c849c07184a3f93fcc8b"
+    },
+    {
+      "name": "E8lite_t0_full_mixed16k_s0",
+      "gpu_h": 3.2289316135985753,
+      "finished_et": "2026-11-27T19:52:06.932176-05:00",
+      "metrics_sha256": "2477837086e508205abf431bbdf565ee3148e31c3e2a9d6e19ab9da5b64bc362"
+    },
+    {
+      "name": "E8lite_t0_mixed_aya128_s0",
+      "gpu_h": 0.12426086594499389,
+      "finished_et": "2026-11-27T20:01:03.755799-05:00",
+      "metrics_sha256": "94e182300e153a3cd6a3f0c8901d6bf89e05ffd74ac7a9bad7705df0e484d1d0"
+    },
+    {
+      "name": "E8lite_t0_mixed_speed128_s0",
+      "gpu_h": 0.11703084925112005,
+      "finished_et": "2026-11-27T20:00:35.524823-05:00",
+      "metrics_sha256": "ef3908b84fd31311b27dbdddf3cf8675c3de1694c4e74126f9890be4a7d07cd5"
+    },
+    {
+      "name": "E8lite_t0_reuse_aya128_s0",
+      "gpu_h": 0.11161406126332521,
+      "finished_et": "2026-11-26T21:35:34.421899-05:00",
+      "metrics_sha256": "a4fddaa8c6913d6112b28ab554d4850c0e14696420492169cc27bdc309ec496f"
+    }
+  ],
+  "total_incremental_gpu_h": 5.8785287151688115,
+  "generation_and_training_gpu_h": 5.420001552526891,
+  "cost_scope": "New E8 work only; retained 12k English responses were reused, not generated again.",
+  "scratch_stop": {
+    "status": "deadline_stopped",
+    "exit_code": 1,
+    "started": "2026-11-24T15:29:08.449290-05:00",
+    "wall_s": 333066.8221361479,
+    "gpu_hours": 92.51856170448552,
+    "includes_engine_startup": true,
+    "hostname": "heck-srv4.ece.gatech.edu",
+    "cuda_visible_devices": "1",
+    "stop_reason": "deadline"
+  }
+}
